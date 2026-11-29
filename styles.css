@@ -98,7 +98,7 @@ h3 { font-size: 1.12rem; line-height: 1.25; margin-bottom: .35rem; color: #263d4
 .research-grid article { min-height: 12rem; padding: 1.25rem; }
 .item-index { display: inline-block; color: var(--green); font-size: .82rem; font-weight: 700; margin-bottom: .2rem; }
 .section-heading > p { color: var(--muted); }
-.band { background: transparent; border: 0; }
+.band { background: transparent; }
 .timeline { display: grid; gap: 1rem; margin-top: 1.4rem; border: 0; }
 .timeline-item, .education-item { display: grid; grid-template-columns: minmax(8rem,.35fr) minmax(0,1fr); gap: 1rem; padding: 1.15rem; }
 .timeline-item h3, .education-item h3 { margin-bottom: .2rem; }
