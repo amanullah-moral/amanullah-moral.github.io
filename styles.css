@@ -46,7 +46,7 @@ h1 { margin: 0; color: #14293b; font-size: clamp(3rem, 7vw, 5.1rem); line-height
 .social-icon.scholar { color: #396c9f; background: #edf4fa; border: 1px solid #d9e6f0; }
 .social-icon.rg { color: #fff; background: #14a184; }
 .portrait-frame { margin: 0; justify-self: end; width: min(100%, 350px); position: relative; }
-.portrait-frame img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 26%; border-radius: 3px; box-shadow: 18px 18px 0 var(--accent-soft); }
+.portrait-frame img { display: block; width: 100%; aspect-ratio: 4 / 4.5; object-fit: cover; object-position: center 26%; border-radius: 3px; box-shadow: 18px 18px 0 var(--accent-soft); }
 .portrait-frame figcaption { margin-top: 25px; color: #7b8a97; font-size: .78rem; letter-spacing: .06em; text-align: right; text-transform: uppercase; }
 .section { padding-top: 82px; padding-bottom: 86px; }
 .section-kicker { margin: 0 0 8px; }
