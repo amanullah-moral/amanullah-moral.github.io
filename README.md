@@ -1,4 +1,4 @@
-# Muhammad Amanullah — GitHub Pages profile
+# Amanullah Moral — GitHub Pages profile
 
 A lightweight, responsive academic profile based on the visual structure of [weng-yue.github.io](https://weng-yue.github.io/). It uses plain HTML and CSS, includes your portrait, social links, research, experience, education, publications, and contact details, and does not load external frameworks or fonts.
 
