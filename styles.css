@@ -153,18 +153,28 @@ h3 { font-size: 1.12rem; line-height: 1.25; margin-bottom: .35rem; color: #263d4
 .service-note p { margin-bottom: .55rem; }
 .service-note p:last-child { margin-bottom: 0; }
 .service-note strong { color: var(--text); }
-.gallery-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .85rem; align-items: start; }
+.gallery-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; align-items: start; }
 .gallery-card {
   margin: 0; overflow: hidden; background: rgba(255,255,255,.86); border: 1px solid var(--line);
   border-radius: 8px; box-shadow: var(--shadow);
 }
+.gallery-card:nth-child(2) { margin-top: 1.1rem; }
+.gallery-card:nth-child(3) { margin-top: .35rem; }
+.gallery-card:nth-child(4) { margin-top: 1.45rem; }
 .gallery-card img {
-  display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 36%;
+  display: block; width: 100%; object-fit: cover; object-position: center 36%;
 }
-.gallery-card figcaption { display: grid; gap: .2rem; padding: .75rem .85rem; color: var(--muted); font-size: .84rem; line-height: 1.4; }
-.gallery-card figcaption strong { color: var(--text); font-size: .95rem; line-height: 1.25; }
-@media (max-width: 1000px) { .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 560px) { .gallery-grid { grid-template-columns: 1fr; } }
+.gallery-card:nth-child(1) img { aspect-ratio: 5 / 4; }
+.gallery-card:nth-child(2) img { aspect-ratio: 4 / 3; }
+.gallery-card:nth-child(3) img { aspect-ratio: 3 / 2; }
+.gallery-card:nth-child(4) img { aspect-ratio: 5 / 4; }
+.gallery-card figcaption { display: grid; gap: .18rem; padding: .65rem .75rem; color: var(--muted); font-size: .82rem; line-height: 1.35; }
+.gallery-card figcaption strong { color: var(--text); font-size: .92rem; line-height: 1.22; }
+@media (max-width: 760px) {
+  .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery-card:nth-child(n) { margin-top: 0; }
+}
+@media (max-width: 520px) { .gallery-grid { grid-template-columns: 1fr; } }
 @media (max-width: 780px) {
   body { font-size: 17px; }
   .site-header { position: static; }
